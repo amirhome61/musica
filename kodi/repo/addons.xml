@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.concertplaylists" name="Concert Playlists" version="0.4.0" provider-name="Amir">
+<addon id="plugin.video.concertplaylists" name="Concert Playlists" version="0.5.0" provider-name="Amir">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
@@ -10,8 +10,8 @@
   <extension point="xbmc.python.script" library="player.py"/>
   <extension point="xbmc.addon.metadata">
     <platform>all</platform>
-    <summary lang="en_GB">Plays playlists of single tracks taken from different concerts</summary>
-    <description lang="en_GB">Plays playlist files made by the Concert Playlists editor. Each entry is a track (a time range) of an MKV file, a DVD folder (played as a stack of its VOB files) or a Blu-ray folder (played from its main playlist file). Every error is written to a log file and shown on screen.</description>
+    <summary lang="en_GB">Browse the concert collection, play single tracks, and play and edit playlists</summary>
+    <description lang="en_GB">Reads the concert database written by the Concert Playlists editor on the PC. Browse a category by letter, open a concert and play any track, add tracks to playlists, and play, reorder, rename or delete playlists. Reload database reads it again after the PC changed it. DVD folders play as a stack of their VOB files and Blu-ray folders from their playlist file. Every error is written to a log file and shown on screen.</description>
   </extension>
 </addon>
 <addon id="repository.amirhome61.concerts" name="Concert Playlists Repository" version="1.0.0" provider-name="amirhome61">
